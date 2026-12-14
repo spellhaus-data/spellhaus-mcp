@@ -1,5 +1,7 @@
 # Spellhaus Trade Data MCP Server
 
+<!-- mcp-name: io.github.spellhaus-data/spellhaus-mcp -->
+
 Read-only Model Context Protocol (MCP) server exposing public commercial trade, healthcare fire-safety, industrial special-process, SBA 7(a) charge-off, environmental/safety compliance, and SMB acquisition diligence JSON benchmarks published by [Spellhaus Trade Data LLC](https://spellhausdata.com/).
 
 - **License:** MIT (code); CC-BY-4.0 (underlying public aggregate benchmark datasets)
@@ -33,22 +35,22 @@ List registered tool schemas without starting stdio mode:
 python3 spellhaus_mcp.py --list-tools
 ```
 
-### Claude Desktop / Cursor MCP Configuration
+### Claude Desktop / Cursor / VS Code MCP Configuration
 
-Add to `claude_desktop_config.json` or `.cursor/mcp.json`:
+Run directly from PyPI with `uvx` (recommended):
 
 ```json
 {
   "mcpServers": {
     "spellhaus-trade-data": {
-      "command": "python3",
-      "args": ["/path/to/spellhaus_mcp.py"]
+      "command": "uvx",
+      "args": ["spellhaus-trade-data-mcp"]
     }
   }
 }
 ```
 
-Or once published to PyPI / GitHub (`spellhaus-data/spellhaus-mcp`):
+Or run directly from GitHub (`spellhaus-data/spellhaus-mcp`):
 
 ```json
 {

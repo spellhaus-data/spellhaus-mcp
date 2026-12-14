@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.spellhaus-data/spellhaus-mcp",
+  "title": "Spellhaus Trade Data",
+  "description": "Read-only MCP server for 9 public CC-BY-4.0 trade, CMS, SBA 7(a), EPA, OSHA, and diligence feeds.",
+  "repository": {
+    "url": "https://github.com/spellhaus-data/spellhaus-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "spellhaus-trade-data-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
