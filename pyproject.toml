@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spellhaus-trade-data-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read-only MCP server for Spellhaus Trade Data public commercial trade, healthcare fire-safety, industrial special-process, and SMB acquisition diligence JSON benchmarks."
 readme = "README.md"
 license = "MIT"
@@ -45,6 +45,7 @@ Issues = "https://github.com/spellhaus-data/spellhaus-mcp/issues"
 
 [project.scripts]
 spellhaus-mcp = "spellhaus_mcp:main"
+spellhaus-trade-data-mcp = "spellhaus_mcp:main"
 
 [tool.setuptools]
 py-modules = ["spellhaus_mcp"]
