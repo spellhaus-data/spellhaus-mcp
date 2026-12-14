@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spellhaus-trade-data-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for Spellhaus Trade Data public commercial trade, healthcare fire-safety, industrial special-process, and SMB acquisition diligence JSON benchmarks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "Spellhaus Research Desk", email = "info@spellhausdata.com"}
+]
+keywords = [
+  "mcp",
+  "model-context-protocol",
+  "public-records",
+  "cms-ktags",
+  "sba-7a",
+  "smb-diligence",
+  "commercial-bids",
+  "industrial-benchmarks"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Information Analysis"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://spellhausdata.com/"
+Documentation = "https://spellhausdata.com/datasets/"
+Repository = "https://github.com/spellhaus-data/spellhaus-mcp"
+Issues = "https://github.com/spellhaus-data/spellhaus-mcp/issues"
+
+[project.scripts]
+spellhaus-mcp = "spellhaus_mcp:main"
+
+[tool.setuptools]
+py-modules = ["spellhaus_mcp"]

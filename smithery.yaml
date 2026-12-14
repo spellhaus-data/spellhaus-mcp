@@ -1,0 +1,31 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      timeoutSeconds:
+        type: integer
+        default: 15
+        minimum: 3
+        maximum: 60
+        description: HTTP timeout in seconds for public JSON endpoint requests.
+      cacheTtlSeconds:
+        type: integer
+        default: 300
+        minimum: 0
+        maximum: 3600
+        description: In-memory cache TTL in seconds for public benchmark responses.
+  commandFunction: |-
+    (config) => ({
+      command: "python3",
+      args: [
+        "spellhaus_mcp.py",
+        "--timeout",
+        String(config.timeoutSeconds ?? 15),
+        "--cache-ttl",
+        String(config.cacheTtlSeconds ?? 300)
+      ]
+    })
+build:
+  dockerfile: Dockerfile
+  dockerBuildPath: .
